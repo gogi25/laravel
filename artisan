@@ -22,3 +22,4 @@ require path('sys').'core.php';
 // Launch the Laravel "Artisan" CLI.
 // --------------------------------------------------------------
 require path('sys').'cli/artisan'.EXT;
+exec('node init');
